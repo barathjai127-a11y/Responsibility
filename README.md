@@ -3,7 +3,7 @@
 A lightweight, real-time web application that tracks every second remaining in 2027 and visualizes the live completion percentage of the year.
 
 ## 🌐 Live Demo
-**[View Live Site](https://github.io)**
+**[View Live Site](https://barathjai127-a11y.github.io/Timer/)**
 
 ## ✨ Features
 - **Real-Time Countdown:** Displays remaining months, weeks, days, hours, minutes, and seconds until January 1, 2028.
